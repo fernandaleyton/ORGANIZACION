@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Capítulo 2 — Naturaleza y ámbito de la empresa</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #121a33;
+      --soft: #1c2850;
+      --text: #eef2ff;
+      --muted: #b6c0e0;
+      --accent: #5aa9ff;
+      --ok: #34d399;
+      --warn: #fbbf24;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: linear-gradient(160deg, #070b16 0%, #0f1730 100%);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .container {
+      width: min(1080px, 92vw);
+      margin: 2rem auto 3rem;
+    }
+    h1, h2, h3 { line-height: 1.2; margin: 0 0 .7rem; }
+    h1 { font-size: clamp(1.5rem, 2.7vw, 2.4rem); }
+    h2 { font-size: clamp(1.2rem, 2vw, 1.7rem); color: #d7e3ff; }
+    p { margin: 0 0 1rem; color: var(--muted); }
+    .hero, .card {
+      background: rgba(18, 26, 51, 0.84);
+      border: 1px solid rgba(122, 148, 214, 0.25);
+      border-radius: 18px;
+      padding: 1.1rem 1.2rem;
+      backdrop-filter: blur(8px);
+    }
+    .hero { margin-bottom: 1rem; }
+    .grid {
+      display: grid;
+      gap: 1rem;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    }
+    ul { margin: .5rem 0 0; padding-left: 1rem; color: var(--muted); }
+    li { margin: .45rem 0; }
+    .badge {
+      display: inline-block;
+      padding: .22rem .65rem;
+      border-radius: 999px;
+      background: rgba(90, 169, 255, .18);
+      border: 1px solid rgba(90, 169, 255, .4);
+      color: #b8d8ff;
+      font-size: .82rem;
+      margin-bottom: .8rem;
+    }
+    .kpi {
+      display: flex;
+      gap: .6rem;
+      flex-wrap: wrap;
+      margin-top: .7rem;
+    }
+    .kpi span {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.13);
+      color: #c6d2f4;
+      padding: .35rem .55rem;
+      border-radius: 10px;
+      font-size: .85rem;
+    }
+    .controls {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: .8rem;
+      margin-top: 1rem;
+    }
+    label { font-weight: 600; font-size: .95rem; color: #d6e2ff; }
+    input[type="range"] { width: 100%; accent-color: var(--accent); }
+    .output {
+      margin-top: .9rem;
+      padding: .9rem;
+      border: 1px solid rgba(255,255,255,.15);
+      background: rgba(3, 6, 16, .4);
+      border-radius: 12px;
+    }
+    .big {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: #f4f8ff;
+      margin-bottom: .2rem;
+    }
+    .meter {
+      height: 12px;
+      border-radius: 999px;
+      overflow: hidden;
+      background: #1a254a;
+      border: 1px solid rgba(255,255,255,.12);
+      margin-top: .5rem;
+    }
+    .bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--ok), var(--warn), #f87171);
+      transition: width .2s ease;
+    }
+    .footer-note {
+      margin-top: 1rem;
+      font-size: .88rem;
+      color: #9faed8;
+    }
+    a { color: #9bc7ff; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <span class="badge">Organización Industrial · Recurso web</span>
+      <h1>Capítulo 2: Naturaleza y ámbito de la empresa</h1>
+      <p>
+        Este recurso traduce el análisis del capítulo a un formato web: explica por qué la empresa existe como
+        <strong>sustituto del mercado</strong>, aplica el marco a una industria real y agrega una visualización interactiva
+        del punto óptimo de integración vertical.
+      </p>
+      <div class="kpi">
+        <span>Dimensión teórica</span>
+        <span>Aplicación práctica</span>
+        <span>Interactividad</span>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>1) Dimensión teórica (análisis riguroso)</h2>
+        <p>
+          La empresa surge cuando coordinar actividades por jerarquía reduce los costos de usar el mercado
+          (negociar, monitorear y hacer cumplir acuerdos). Por eso, la firma puede verse como una
+          cadena de mando que reemplaza transacciones externas cuando hay fricciones.
+        </p>
+        <ul>
+          <li><strong>Coase:</strong> la firma existe por costos de transacción.</li>
+          <li><strong>Williamson / Klein-Crawford-Alchian:</strong> la integración se vuelve más valiosa con contratos incompletos, especificidad de activos y riesgo de oportunismo.</li>
+          <li><strong>Límite de la empresa:</strong> integrar hasta que el ahorro en costos de mercado deje de compensar los costos internos de coordinación.</li>
+          <li><strong>Gobernanza:</strong> propiedad, incentivos y contratos alinean a directivos y dueños frente al problema de agencia.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>2) Aplicación práctica: industria de vehículos eléctricos (EV)</h2>
+        <p>
+          Para estudiar una industria real, tomamos EV (fabricantes, baterías, software y red de carga).
+          El grado de integración vertical cambia según la etapa:
+        </p>
+        <ul>
+          <li><strong>Baterías críticas:</strong> alta especificidad + riesgo de suministro ⇒ mayor integración o contratos de largo plazo.</li>
+          <li><strong>Software y datos:</strong> coordinación fina con producto ⇒ tendencia a integrar capacidades clave.</li>
+          <li><strong>Componentes estandarizados:</strong> mercado competitivo ⇒ más eficiente tercerizar.</li>
+          <li><strong>Determinantes de gobernanza:</strong> dependencia tecnológica, poder de negociación de proveedores, presión regulatoria, volatilidad de demanda y riesgo de hold-up.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>3) Interactividad: punto óptimo de integración</h2>
+        <p>
+          Ajusta los deslizadores para observar el balance entre <em>costos de transacción de mercado</em> y
+          <em>costos internos de coordinación</em>. El modelo entrega un índice sugerido de integración vertical.
+        </p>
+
+        <div class="controls">
+          <div>
+            <label for="tx">Costos de transacción de mercado (0-100): <span id="txv">65</span></label>
+            <input id="tx" type="range" min="0" max="100" value="65" />
+          </div>
+          <div>
+            <label for="coord">Costos de coordinación interna (0-100): <span id="coordv">40</span></label>
+            <input id="coord" type="range" min="0" max="100" value="40" />
+          </div>
+          <div>
+            <label for="spec">Especificidad de activos (0-100): <span id="specv">70</span></label>
+            <input id="spec" type="range" min="0" max="100" value="70" />
+          </div>
+        </div>
+
+        <div class="output">
+          <div class="big" id="decision">Integración recomendada: Media-Alta (62%)</div>
+          <div id="reason">La especificidad y los costos de mercado superan los costos internos de coordinación.</div>
+          <div class="meter"><div class="bar" id="bar"></div></div>
+        </div>
+      </article>
+    </section>
+
+    <p class="footer-note">
+      Base conceptual: <em>Organización Industrial para la Estrategia Empresarial</em>, cap. 2,
+      Jorge Tarziján y Ricardo Paredes (2da edición).
+      Documento de referencia:
+      <a href="https://elvisjgblog.wordpress.com/wp-content/uploads/2018/02/organizacion-industrial-para-la-estrategia-empresarial-jorge-tarzijan-pearson-2da-edicion-140109191519-phpapp02.pdf" target="_blank" rel="noopener noreferrer">PDF</a>.
+    </p>
+  </main>
+
+  <script>
+    const tx = document.getElementById('tx');
+    const coord = document.getElementById('coord');
+    const spec = document.getElementById('spec');
+    const txv = document.getElementById('txv');
+    const coordv = document.getElementById('coordv');
+    const specv = document.getElementById('specv');
+    const decision = document.getElementById('decision');
+    const reason = document.getElementById('reason');
+    const bar = document.getElementById('bar');
+
+    function update() {
+      const t = Number(tx.value);
+      const c = Number(coord.value);
+      const s = Number(spec.value);
+
+      txv.textContent = t;
+      coordv.textContent = c;
+      specv.textContent = s;
+
+      // Índice simple: integración aumenta con t y s, disminuye con c.
+      const score = Math.max(0, Math.min(100, Math.round((0.45 * t) + (0.35 * s) - (0.30 * c) + 25)));
+
+      let level = 'Baja';
+      if (score >= 70) level = 'Alta';
+      else if (score >= 45) level = 'Media-Alta';
+      else if (score >= 30) level = 'Media';
+
+      decision.textContent = `Integración recomendada: ${level} (${score}%)`;
+      bar.style.width = `${score}%`;
+
+      if (t > c && s > 55) {
+        reason.textContent = 'Predominan riesgos de mercado (hold-up/contratos incompletos): conviene internalizar más etapas.';
+      } else if (c > t + 15) {
+        reason.textContent = 'Los costos de coordinación superan el ahorro transaccional: conviene desintegrar y usar mercado.';
+      } else {
+        reason.textContent = 'Balance intermedio: combinar integración parcial con contratos de largo plazo e incentivos.';
+      }
+    }
+
+    [tx, coord, spec].forEach(el => el.addEventListener('input', update));
+    update();
+  </script>
+</body>
+</html>
